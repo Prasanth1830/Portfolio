@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasanth - Full Stack Developer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 60px;
+            padding: 40px 0;
+        }
+
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.3em;
+            opacity: 0.95;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .project-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+
+        .project-title {
+            font-size: 1.8em;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .tech-stack {
+            display: inline-block;
+            background: #f0f0f0;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .project-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            min-height: 60px;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .github-link, .demo-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            flex: 1;
+            justify-content: center;
+        }
+
+        .github-link {
+            background: #24292e;
+            color: white;
+        }
+
+        .github-link:hover {
+            background: #000;
+            transform: scale(1.05);
+        }
+
+        .demo-link {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .demo-link:hover {
+            background: linear-gradient(135deg, #764ba2, #667eea);
+            transform: scale(1.05);
+        }
+
+        .github-icon {
+            width: 24px;
+            height: 24px;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 30px 0;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 2.5em;
+            }
+
+            .project-links {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .github-link, .demo-link {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Prasanth</h1>
+            <p>Full Stack Developer | AI Enthusiast | Problem Solver</p>
+        </header>
+
+        <div class="projects-grid">
+            <!-- Flight Booking System -->
+            <div class="project-card">
+                <div class="project-header">
+                    <div>
+                        <h2 class="project-title">Flight Booking System</h2>
+                        <span class="tech-stack">React • JavaScript • CSS</span>
+                    </div>
+                </div>
+                <p class="project-description">
+                    A comprehensive flight booking platform with wallet management, real-time flight search, booking management, and secure payment processing. Features include passenger information forms, balance tracking, and booking history.
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/Prasanth1830/flight-booking-system" target="_blank" class="github-link">
+                        <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                    <a href="https://flight-booking-system-taupe-delta.vercel.app/" target="_blank" class="demo-link">
+                        <span>🚀</span> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <!-- TrueState Sales Management -->
+            <div class="project-card">
+                <div class="project-header">
+                    <div>
+                        <h2 class="project-title">TruEstate Sales Management</h2>
+                        <span class="tech-stack">Full-Stack • React • Node.js • Database</span>
+                    </div>
+                </div>
+                <p class="project-description">
+                    Full-stack retail sales management system with advanced search, filtering, sorting, and pagination. Streamlines sales operations, inventory tracking, and customer relationship management for real estate businesses.
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/Prasanth1830/truestate-sales-management" target="_blank" class="github-link">
+                        <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                    <a href="https://truestate-sales-management-n723.vercel.app/" target="_blank" class="demo-link">
+                        <span>🚀</span> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <!-- Real Estate Platform -->
+            <div class="project-card">
+                <div class="project-header">
+                    <div>
+                        <h2 class="project-title">Real Estate Platform</h2>
+                        <span class="tech-stack">React • JavaScript • CSS</span>
+                    </div>
+                </div>
+                <p class="project-description">
+                    Modern real estate property listing platform with advanced search and filtering capabilities. Browse properties, view detailed listings, and connect with sellers through an intuitive, responsive interface.
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/Prasanth1830/real-estates" target="_blank" class="github-link">
+                        <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                    <a href="https://real-estates-khaki.vercel.app/" target="_blank" class="demo-link">
+                        <span>🚀</span> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <!-- Editable HTML Poster -->
+            <div class="project-card">
+                <div class="project-header">
+                    <div>
+                        <h2 class="project-title">Editable HTML Poster Editor</h2>
+                        <span class="tech-stack">HTML • CSS • JavaScript</span>
+                    </div>
+                </div>
+                <p class="project-description">
+                    Interactive web-based poster design tool with drag-and-drop functionality. Import HTML, add text and images, edit properties in real-time, and export your creations. Features undo/redo and intuitive keyboard shortcuts.
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/Prasanth1830/Editable-HTML-Poster" target="_blank" class="github-link">
+                        <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                    <a href="https://editable-html-poster.vercel.app/" target="_blank" class="demo-link">
+                        <span>🚀</span> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <!-- Memorae WhatsApp Assistant -->
+            <div class="project-card">
+                <div class="project-header">
+                    <div>
+                        <h2 class="project-title">Memorae - WhatsApp Assistant</h2>
+                        <span class="tech-stack">React • WhatsApp API • Calendar Integration</span>
+                    </div>
+                </div>
+                <p class="project-description">
+                    AI-powered WhatsApp reminder assistant supporting 100+ languages. Set one-time or recurring reminders, sync with Google Calendar, create lists, and manage tasks through natural voice or text conversations - all within WhatsApp.
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/Prasanth1830/memory-project" target="_blank" class="github-link">
+                        <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                    <a href="https://memory-blush-nine.vercel.app/" target="_blank" class="demo-link">
+                        <span>🚀</span> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <!-- MedAI Project -->
+            <div class="project-card">
+                <div class="project-header">
+                    <div>
+                        <h2 class="project-title">MedAI - Healthcare Diagnostics</h2>
+                        <span class="tech-stack">Python • Machine Learning • Jupyter Notebook</span>
+                    </div>
+                </div>
+                <p class="project-description">
+                    AI-powered medical diagnostic system leveraging machine learning for healthcare analysis. Utilizes advanced algorithms for pattern recognition and data-driven insights to assist in medical decision-making and patient care.
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/Prasanth1830/MedAI" target="_blank" class="github-link">
+                        <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                    <a href="https://med-ai-murex.vercel.app/" target="_blank" class="demo-link">
+                        <span>🚀</span> Live Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built with ❤️ by Prasanth | 
+            <a href="https://github.com/Prasanth1830" target="_blank">View All Projects on GitHub</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
